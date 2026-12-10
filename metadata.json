@@ -1,0 +1,6 @@
+{
+  "name": "Cartas de Luz",
+  "description": "Crea y envía cartas de cumpleaños interactivas con sobre lacrado, recuerdos ilustrados, caja musical y vela de deseos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
