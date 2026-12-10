@@ -1,25 +1,29 @@
+import heroWaxLetterImg from '../assets/images/hero_wax_letter_desk_1796884504482.jpg';
+import memoryStarlightImg from '../assets/images/memory_starlight_evening_1796884505669.jpg';
+import memoryCoffeeImg from '../assets/images/memory_morning_coffee_1796884505143.jpg';
+import memoryBotanicalImg from '../assets/images/memory_botanical_garden_1796884505169.jpg';
 import { BirthdayLetter, PaperTheme, SealColor, SealEmblem } from '../types/letter';
 
 export const CURATED_ARTWORK = [
   {
     id: 'desk',
     label: 'Sobre y ramo de olivo',
-    src: '/src/assets/images/hero_wax_letter_desk_1796884504482.jpg',
+    src: heroWaxLetterImg,
   },
   {
     id: 'lanterns',
     label: 'Linternas bajo las estrellas',
-    src: '/src/assets/images/memory_starlight_evening_1796884505669.jpg',
+    src: memoryStarlightImg,
   },
   {
     id: 'coffee',
     label: 'Café de mañana y cuaderno',
-    src: '/src/assets/images/memory_morning_coffee_1796884505143.jpg',
+    src: memoryCoffeeImg,
   },
   {
     id: 'conservatory',
     label: 'Invernadero de camelias',
-    src: '/src/assets/images/memory_botanical_garden_1796884505169.jpg',
+    src: memoryBotanicalImg,
   },
 ] as const;
 
