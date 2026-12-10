@@ -16,9 +16,28 @@
       rel="stylesheet"
     />
   </head>
-  <body>
+  <body style="background-color:#0b101b;color:#f8f5ee;margin:0;">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Si se abre en GitHub Pages desde la rama raíz sin compilar, redirige a ./docs/
+      window.setTimeout(function () {
+        var root = document.getElementById('root');
+        if (
+          root &&
+          root.childElementCount === 0 &&
+          window.location.hostname.indexOf('github.io') !== -1 &&
+          window.location.pathname.indexOf('/docs') === -1
+        ) {
+          fetch('./docs/index.html', { method: 'HEAD' })
+            .then(function (res) {
+              if (res.ok) {
+                window.location.replace('./docs/' + window.location.search + window.location.hash);
+              }
+            })
+            .catch(function () {});
+        }
+      }, 500);
+    </script>
   </body>
 </html>
-

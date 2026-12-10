@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cartas de Luz — Cartas de Cumpleaños Interactivas</title>
+    <meta name="description" content="Crea y envía cartas de cumpleaños interactivas con sobre lacrado, recuerdos ilustrados, caja musical y vela de deseos." />
+    <meta property="og:title" content="Cartas de Luz — Cartas de Cumpleaños Interactivas" />
+    <meta property="og:description" content="Crea y envía cartas de cumpleaños interactivas con sobre lacrado, recuerdos ilustrados, caja musical y vela de deseos." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-CU6czVu9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BhhJEUlH.css">
+  </head>
+  <body style="background-color:#0b101b;color:#f8f5ee;margin:0;">
+    <div id="root"></div>
+    <script>
+      // Si se abre en GitHub Pages desde la rama raíz sin compilar, redirige a ./docs/
+      window.setTimeout(function () {
+        var root = document.getElementById('root');
+        if (
+          root &&
+          root.childElementCount === 0 &&
+          window.location.hostname.indexOf('github.io') !== -1 &&
+          window.location.pathname.indexOf('/docs') === -1
+        ) {
+          fetch('./docs/index.html', { method: 'HEAD' })
+            .then(function (res) {
+              if (res.ok) {
+                window.location.replace('./docs/' + window.location.search + window.location.hash);
+              }
+            })
+            .catch(function () {});
+        }
+      }, 500);
+    </script>
+  </body>
+</html>
